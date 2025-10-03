@@ -1,0 +1,396 @@
+*{
+    padding: 0;
+    margin: 0;
+    border: border-box;
+    color: black;
+}
+html{
+    height:100%;
+}
+
+body{
+    background-color:  #eaeaea;
+    min-height: 100vh;
+    display:flex;
+    flex-direction: column;
+}
+
+a{
+    text-decoration: none;
+    font-family: arial;
+    font-weight: bold;
+}
+.logocontainer{
+    margin-top: 1rem;
+    height: 0.5rem;
+    width : 4rem;
+}
+
+.logo h2{
+    padding-top: 2rem;
+}
+
+.nav{
+    top:0;
+    padding-bottom: 1.5rem;
+    background-color: #eaeaea;
+    height: 4rem;
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.afternav{
+    margin-right: 5rem;
+    display:flex;
+    align-items:center;
+}
+.afternav img{
+    background-size:cover;
+    width: 100%;
+}
+.search{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:0.5rem;
+}
+
+.search1{
+    
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    
+}
+.search1 h4{
+    font-size: 1.5rem;
+    font-weight: bold;
+
+}
+.searchin{
+    margin-left: 5rem;
+    width:25rem;
+    font-family: arial;
+    background-color:white;
+    padding:0.5rem 1rem;
+    border:none;
+    outline:none;
+    border-radius: 1rem;
+    font-size:1rem;
+    font-weight: bold;
+}
+.button{
+    background-color: #fede4f;
+    color:black;
+    padding:0.5rem 1rem;
+    border:none;
+    outline:none;
+    border-radius: 1rem;
+    font-size:1rem;
+    font-weight: bold;
+}
+.button:active
+{
+    scale:0.96;
+}
+
+.List:hover{
+   scale:1.05;
+}
+
+.logo{
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.login{
+    background-color: #fede4f;
+    padding:0.5rem 1rem;
+    border:none;
+    outline:none;
+    border-radius: 1rem;
+    font-size:1rem;
+    font-weight: bold;
+    cursor:pointer;
+    font-family: arial;
+    margin-top: 2rem;
+    color:black;
+
+
+}
+
+
+.login:hover{
+   scale:1.05;
+}
+.alllist
+{
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap:2rem;
+    margin-top: 2.5rem;
+    font-family: arial;
+    font-weight: bold;
+    font-size:1rem;
+}
+
+
+
+
+
+/*shop*/
+.allpro
+{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(360px,auto));
+    align-items: center;
+    gap:8rem;
+    text-align: center;
+    padding-top: 2rem;
+    margin-top: 2rem;
+    margin-left: 10rem;
+    padding-left: 10rem;
+    padding-right: 10rem;
+    
+}
+.product{
+    border-radius: 20px;
+    max-width: 12rem;
+    background-color:#f6f6f6;
+    padding:1rem;
+    box-shadow: 0 5px 5px #e1e1e1;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: 500ms ease-in-out;
+}
+.proimg{
+    height:200px;
+    background-size:contain;
+    background-repeat:no-repeat;
+    margin-top:1rem;
+    margin-bottom:1rem;
+}
+#img1{
+    background-image: url(./imgs/yellow-suit-BB.png);
+}
+#img2{
+    background-image: url(./imgs/van.png);
+}
+#img3{
+    background-image: url(./imgs/bear.png);
+}
+#img4{
+    background-image: url(./imgs/book.png);
+}
+#img5{
+    background-image: url(./imgs/burnner1.png);
+}
+#img6{
+    background-image: url(./imgs/face-mask.png);
+}
+#img7{
+    background-image: url(./imgs/glove.png);
+}
+#img8{
+    background-image: url(./imgs/meth.png);
+}
+#img9{
+    background-image: url(./imgs/items.png);
+}
+
+.product h4{
+    font-size: 1.3rem;
+    margin: 0.5rem 0;
+}
+.product div{
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.product:hover{
+    scale:1.01;
+    box-shadow: 0.01rem 0.5rem 1rem #bcbdbc;
+}
+.probutton{
+    background-color: #fede4f;
+    color:black;
+    padding:0.2rem 0.5rem;
+    border:none;
+    outline:none;
+    border-radius: 0.5rem;
+    font-size:1rem;
+    cursor:pointer;
+    font-family: arial;
+    transition: all 0.2s ease;
+}
+.probutton:active
+{
+    scale:0.96;
+}
+
+/*about*/
+.about{
+    width:90%;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    margin:20px auto;
+}
+.about p{
+    font-size: 1.5rem;
+    padding-left: 30%;
+    padding-right: 30%;
+}
+.tutticard{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.card1{
+    display:flex;
+    margin-left: 30rem;
+    left:0;
+    height:15rem;
+    gap:1rem;
+    margin-top: 2rem;
+}
+.card2{
+    display:flex;
+    margin-right: 30rem;
+    right:0;
+    height:15rem;
+    gap:1rem;
+    margin-top: 15rem;
+}
+.aboutimg1{
+    background-size:contain;
+    background-repeat:no-repeat;
+    height: 20rem;
+    width: 15rem;
+    border-radius: 5rem;
+    box-shadow: 1rem 1rem 5rem black;
+    overflow: hidden;
+}
+
+
+.intro1{
+    margin-top: 5rem;
+}
+.intro2{
+    margin-top: 5rem;
+}
+
+
+
+.intro1 h1{
+    color: black;
+}
+.intro2 h1{
+   
+    color:black;
+}
+/*section*/
+.section{
+    margin-top:15rem;
+    margin-bottom: 5rem;
+    width: 100%;
+    height:10rem;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:2rem;
+    margin-bottom: 10rem;
+}
+
+/*footer*/
+
+footer{
+    margin-top: auto;
+}
+
+.copyright
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #eaeaea;;
+    width: 100%;
+    height: 5rem;
+    padding-top:5px;
+    margin-top: 10rem;
+    color:black;
+}
+
+.social{
+    margin-top: 5rem;
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(360px,auto));
+    align-items: center;
+    justify-content: center;
+    gap:1rem;
+    margin-left: 20rem;
+    
+}
+#fb{
+    background-image: url(./imgs/facebook.png);
+}
+#ig{
+    background-image: url(./imgs/instagram.png);
+}
+#tiktok{
+    background-image: url(./imgs/tiktok.png);
+}
+#yt{
+    background-image: url(./imgs/youtube.png);
+}
+.socialimg
+{
+    height:2rem;
+    background-size:contain;
+    background-repeat:no-repeat;
+    margin-top:1rem;
+    margin-left: 1rem;
+    margin-bottom:1rem;
+}
+.socialtitle
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10rem;
+}
+
+.offer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15rem;
+    font-weight: bold;
+}
+/*login page*/
+.loginbox{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:100%;
+    width: 100%;
+    margin-top: 10rem;
+}
+.content{
+    border-radius: 1rem;
+    background-color: white;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    padding-right: 2rem;
+    padding-left: 2rem;
+}
+.content form{
+    display: flex;
+    gap:1rem;
+    align-items: center;
+    flex-direction: column;
+}
